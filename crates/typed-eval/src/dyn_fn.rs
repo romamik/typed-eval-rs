@@ -17,7 +17,7 @@ impl DynFn {
         Ret: EvalType,
     {
         Self {
-            boxed_fun: Box::new(BoxedFn(Box::new(f))),
+            boxed_fun: Box::new(BoxedFn::<Arg, Ret>(Box::new(f))),
             arg_type: Arg::type_info(),
             ret_type: Ret::type_info(),
         }
